@@ -179,6 +179,7 @@ ch-vmm supports GPU passthrough to VMs using VFIO (Virtual Function I/O). This a
 
 #### Prerequisites
 
+
 - GPU device plugin installed in the cluster (e.g., [NVIDIA Kubevirt Device Plugin](https://github.com/NVIDIA/kubevirt-gpu-device-plugin) or custom device plugin)
 - IOMMU enabled on the host system (add `intel_iommu=on` or `amd_iommu=on` to kernel boot parameters)
 - GPU devices must be bound to `vfio-pci` driver on the host nodes
