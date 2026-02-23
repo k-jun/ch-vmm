@@ -84,7 +84,7 @@ func (r *VMReconciler) Reconcile(ctx context.Context, req ctrl.Request) (ctrl.Re
 	if rerr != nil {
 		return ctrl.Result{}, rerr
 	}
-	return ctrl.Result{RequeueAfter: 15 * time.Second}, nil
+	return ctrl.Result{RequeueAfter: 5 * time.Second}, nil
 }
 
 func (r *VMReconciler) chReconcile(ctx context.Context, vm *v1beta1.VirtualMachine) error {
